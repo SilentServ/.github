@@ -1,7 +1,7 @@
-**SilentServ** does three things: AI, Business and Tech. In plain English, for people anywhere.
+**SilentServ** does three things: AI, Business and Tech. We quietly take care of it, for people anywhere.
 
 - **AI:** ChatGPT, Claude or Gemini set up and tested for the work you repeat
-- **Business:** logos, business cards, and websites hosted, watched and looked after
+- **Business:** logos, business cards, and websites checked, watched and fixed
 - **Tech:** help with scams, bills, privacy, computers and home servers
 
 **Where to find us**
