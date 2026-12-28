@@ -1,6 +1,12 @@
-**SilentServ** helps people get real use out of AI, and looks after their business and their tech too. In plain English, for people anywhere.
+**SilentServ** does three things: AI, Business and Tech. In plain English, for people anywhere.
 
-- 🌐 [silentserv.com](https://silentserv.com): your AI set up and tested for the work you repeat, logos and website care, and help with scams, bills, privacy and everyday tech
+- **AI:** ChatGPT, Claude or Gemini set up and tested for the work you repeat
+- **Business:** logos, business cards, and websites hosted, watched and looked after
+- **Tech:** help with scams, bills, privacy, computers and home servers
+
+**Where to find us**
+
+- 🌐 [silentserv.com](https://silentserv.com): everything we do, with the prices
 - 🧰 [silentserv.dev](https://silentserv.dev): tools AI agents can call over MCP or a REST API, such as checks, watches, schedules and human sign-off
 - 🔎 [spotthescam.ai](https://spotthescam.ai): free practice at telling AI scams from the real thing
 - 📘 [Learn AI](https://silentserv.com/learn-ai): free guides, from your first question to prompts that do real work
